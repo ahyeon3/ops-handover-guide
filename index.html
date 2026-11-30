@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>굿투그레이트 운영지원팀 인수인계 </title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta property="og:title" content="굿투그레이트 운영지원팀 인수인계 ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahyeon3.github.io/ops-handover-ceo/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --indigo:#7459D9; --indigo-deep:#422F8A; --indigo-2:#A08BE6; --indigo-3:#CFC4F3; --indigo-tint:#EEECFA;
+  --text:#11263C; --text-2:#4B5563; --muted:#757575; --muted-2:#A2A3A5; --line:#ECE9F1; --line-2:#D0D1D2;
+  --bg:#F2F2F7; --panel:#F8F9FE; --card:#FFFFFF; --card-2:#F8F9FE;
+  --pink:#FA4778; --green:#14C393; --yellow:#F5B800; --blue:#1F8DED;
+  --pink-bg:#FFEEF3; --green-bg:#E6F9F3; --yellow-bg:#FFF7DB; --blue-bg:#E8F3FD;
+  --sh16:0 18px 28px rgba(50,50,71,.07),0 8px 12px rgba(50,50,71,.06);
+  --sh4:0 4px 8px rgba(50,50,71,.01),0 4px 4px rgba(0,0,0,.08);
+  --r:20px; --r-s:14px;
+  --fs:14.5px; --fs-s:13.5px; --fs-xs:12.5px;
+}
+html[data-theme="dark"]{
+  --indigo:#7D7BFF; --indigo-deep:#B4B2FF; --indigo-2:#9A98FF; --indigo-3:#5A58B8; --indigo-tint:#2A2A48;
+  --text:#EBEBF5; --text-2:#C9C9D6; --muted:#9A9AA8; --muted-2:#6E6E7A; --line:#3D3C41; --line-2:#4A4950;
+  --bg:#1C1C1E; --panel:#232326; --card:#2C2C2E; --card-2:#333336;
+  --pink:#FF6B93; --green:#2BD9A8; --yellow:#F2C94C; --blue:#4DA3F5;
+  --pink-bg:#3A2630; --green-bg:#1F3A33; --yellow-bg:#3A3320; --blue-bg:#1F2E40;
+  --sh16:0 18px 28px rgba(0,0,0,.35),0 8px 12px rgba(0,0,0,.25);
+  --sh4:0 4px 8px rgba(0,0,0,.2);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--text);font-size:var(--fs);line-height:1.6;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--indigo);text-decoration:none}
+b,strong{font-weight:600}
+p{margin:0}
+.app{display:grid;grid-template-columns:80px minmax(0,1fr) 300px;min-height:100vh}
+
+/* rail */
+.rail{background:var(--card);border-right:1px solid var(--line);padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:6px;position:sticky;top:0;height:100vh}
+.logo{width:44px;height:44px;border-radius:16px;background:var(--indigo);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;letter-spacing:.5px;margin-bottom:14px;font-family:Poppins,sans-serif}
+.rail button{width:46px;height:46px;border-radius:14px;border:0;background:transparent;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative;transition:.15s}
+.rail button:hover{background:var(--indigo-tint);color:var(--indigo)}
+.rail button.on{background:var(--indigo);color:#fff}
+.rail button svg{width:21px;height:21px}
+.rail button .tip{position:absolute;left:56px;top:50%;transform:translateY(-50%);background:var(--text);color:var(--bg);font-size:12px;padding:4px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:.15s;z-index:20}
+.rail button:hover .tip{opacity:1}
+
+/* top bar */
+.main{min-width:0}
+.topbar{height:68px;display:flex;align-items:center;gap:6px;padding:0 36px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:10}
+.tabs{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;background:transparent;font:inherit;font-weight:600;font-size:14.5px;letter-spacing:-.01em;color:var(--muted);padding:9px 12px;cursor:pointer;position:relative;white-space:nowrap;border-radius:10px;transition:.15s}
+.tab:hover{color:var(--text);background:var(--indigo-tint)}
+.tab.on{color:var(--text)}
+.tab.on::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;border-radius:2px;background:var(--indigo)}
+.top-right{display:flex;align-items:center;gap:12px;margin-left:auto}
+.date{font-size:13px;color:var(--muted);white-space:nowrap}
+.theme{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--text)}
+.theme svg{width:17px;height:17px}
+
+/* content rhythm */
+.content{padding:30px 36px 56px;min-width:0}
+.view{display:none;min-width:0}
+.view.on{display:block}
+.view > * + *{margin-top:20px}
+.view > h1{margin:0}
+.view > h1 + *{margin-top:18px}
+.view > h2{margin-top:30px}
+.view > h2 + *{margin-top:12px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.hero > div{display:grid;gap:12px}
+
+h1{font-size:26px;line-height:1.3;margin:0;font-weight:700;letter-spacing:-.02em}
+h2{font-size:18px;line-height:1.35;margin:0 0 16px;font-weight:700;letter-spacing:-.02em}
+h3{font-size:16px;line-height:1.4;margin:0 0 8px;font-weight:600;letter-spacing:-.015em}
+h4{font-size:13.5px;line-height:1.4;margin:0 0 8px;font-weight:600;color:var(--text-2);letter-spacing:0}
+* + h4{margin-top:14px}
+.label{font-size:11.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:600}
+.sub{color:var(--muted);font-size:13.5px}
+.lead{font-size:15px;color:var(--text-2);max-width:900px}
+.small{font-size:var(--fs-s)}
+.mini{font-size:12.5px;color:var(--muted)}
+.muted{color:var(--muted)}
+.nowrap{white-space:nowrap}
+.note{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.55}
+.hl{background:var(--yellow-bg);padding:0 4px;border-radius:4px}
+
+/* grid & cards */
+.grid{display:grid;gap:20px;min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.g6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.stack{display:grid;gap:20px;align-content:start}
+.card{background:var(--card);border-radius:var(--r);padding:22px 24px;box-shadow:var(--sh16);border:1px solid transparent;min-width:0}
+html[data-theme="dark"] .card{border-color:var(--line)}
+.card.flat{box-shadow:var(--sh4)}
+.card.tint{background:var(--indigo-tint);box-shadow:none}
+.card > :last-child{margin-bottom:0}
+a.card{display:flex;flex-direction:column;gap:6px;color:inherit;transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-2px);box-shadow:0 22px 32px rgba(50,50,71,.12),0 10px 14px rgba(50,50,71,.08)}
+a.card h3{margin:2px 0 0}
+a.card p{color:var(--muted);font-size:13.5px;line-height:1.55}
+a.card .pill{margin-top:auto;align-self:flex-start}
+a.card .pill{margin-top:14px}
+.stat{padding:20px 22px}
+.stat .k{font-size:12.5px;color:var(--muted);font-weight:500;letter-spacing:0}
+.stat .v{font-size:28px;font-weight:700;line-height:1.15;margin:6px 0 4px;color:var(--text);font-family:Poppins,"Pretendard Variable",sans-serif;letter-spacing:-.3px}
+.stat .d{font-size:13px;color:var(--text-2);line-height:1.5}
+.ico{width:48px;height:48px;border-radius:16px;display:flex;align-items:center;justify-content:center;flex:none}
+.ico svg{width:22px;height:22px}
+.ico.indigo{background:var(--indigo-tint);color:var(--indigo)}
+.ico.pink{background:var(--pink-bg);color:var(--pink)}
+.ico.green{background:var(--green-bg);color:var(--green)}
+.ico.yellow{background:var(--yellow-bg);color:var(--yellow)}
+.ico.blue{background:var(--blue-bg);color:var(--blue)}
+.row{display:flex;gap:14px;align-items:flex-start}
+
+/* tables */
+.tablewrap{overflow-x:auto;min-width:0}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:12.5px;letter-spacing:0;padding:8px 12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--text)}
+tr:last-child td{border-bottom:0}
+td:first-child,th:first-child{padding-left:4px}
+td:last-child,th:last-child{padding-right:4px}
+td.k,th.k{font-weight:600;min-width:96px;max-width:220px}
+td small{color:var(--muted);font-weight:400;font-size:12.5px}
+.card.tint th{border-bottom-color:rgba(116,89,217,.18)}
+.card.tint td{border-bottom-color:rgba(116,89,217,.14)}
+html[data-theme="dark"] .card.tint th,html[data-theme="dark"] .card.tint td{border-bottom-color:var(--line)}
+
+/* pills, tags, owners */
+.pill{display:inline-block;padding:3px 11px;border-radius:100px;font-size:12.5px;letter-spacing:0;font-weight:600;white-space:nowrap;line-height:1.5}
+.pill.indigo{background:var(--indigo-tint);color:var(--indigo)}
+.pill.pink{background:var(--pink-bg);color:var(--pink)}
+.pill.green{background:var(--green-bg);color:var(--green)}
+.pill.yellow{background:var(--yellow-bg);color:var(--yellow)}
+.pill.blue{background:var(--blue-bg);color:var(--blue)}
+.pill.gray{background:var(--bg);color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:100px;font-size:12px;font-weight:600;background:var(--indigo-tint);color:var(--indigo)}
+.tag{display:inline-block;padding:3px 9px;border-radius:8px;font-size:12.5px;letter-spacing:0;font-weight:600;background:var(--bg);color:var(--text-2);margin:0 6px 6px 0;line-height:1.5}
+.tag.a{background:var(--indigo-tint);color:var(--indigo)}
+.tag.b{background:var(--green-bg);color:#0E8F6C}
+.tag.c{background:var(--yellow-bg);color:#8A6400}
+.tag.p{background:var(--pink-bg);color:var(--pink)}
+.tag.bl{background:var(--blue-bg);color:var(--blue)}
+html[data-theme="dark"] .tag.b{color:var(--green)}
+html[data-theme="dark"] .tag.c{color:var(--yellow)}
+.owner{font-weight:600;white-space:nowrap}
+.o-a{color:var(--indigo)}
+.o-b{color:#0E8F6C}
+.o-c{color:#9A6F00}
+.o-ceo,.o-fin{color:var(--blue)}
+html[data-theme="dark"] .o-b{color:var(--green)}
+html[data-theme="dark"] .o-c{color:var(--yellow)}
+.o-lead{color:#E0262F;font-weight:700}
+html[data-theme="dark"] .o-lead{color:#FF6B6B}
+.lead-note{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:#FDECEC;color:#7A1C22;font-size:14px;line-height:1.5}
+html[data-theme="dark"] .lead-note{background:#3A2226;color:#F5C2C5}
+.ceo-todo{border-left:5px solid #E0262F}
+.ceo-todo h2{display:flex;align-items:center;gap:10px}
+.ceo-todo .todo-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ceo-todo .todo-list li{display:flex;align-items:center;gap:12px;background:var(--panel);border-radius:12px;padding:12px 16px;font-size:14.5px;font-weight:500}
+.ceo-todo .todo-list .when{flex:0 0 58px;text-align:center;background:#FDECEC;color:#E0262F;border-radius:8px;padding:3px 0;font-size:12.5px;font-weight:700}
+html[data-theme="dark"] .ceo-todo .todo-list .when{background:#3A2226;color:#FF6B6B}
+.ceo-todo .todo-list .muted{font-weight:400}
+.lead-badge{display:inline-block;background:#E0262F;color:#fff;border-radius:6px;padding:2px 8px;font-weight:700;font-size:12px;white-space:nowrap}
+
+/* lists & text blocks */
+ul,ol{margin:4px 0 0;padding-left:17px}
+li{margin:5px 0;line-height:1.55}
+li::marker{color:var(--muted-2)}
+ul.small li,ol.small li{line-height:1.55}
+.two{columns:2;column-gap:28px}
+.two li{break-inside:avoid}
+.callout{border-radius:var(--r-s);padding:14px 18px;background:var(--panel);border:1px solid var(--line);font-size:14px;line-height:1.6}
+.callout.indigo{background:var(--indigo-tint);border-color:transparent}
+.callout.pink{background:var(--pink-bg);border-color:transparent}
+.callout.green{background:var(--green-bg);border-color:transparent}
+.callout.yellow{background:var(--yellow-bg);border-color:transparent}
+.callout ul,.callout ol{margin-top:6px}
+.quote{font-size:15px;line-height:1.7;color:var(--text);border-left:3px solid var(--indigo);padding-left:16px;margin:0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:10px;background:var(--indigo-tint);color:var(--indigo);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px}
+.steps .t{font-weight:600}
+.steps .s{color:var(--text-2);font-size:13px}
+.kv{display:grid;grid-template-columns:96px 1fr;gap:10px 16px;font-size:14px;line-height:1.55;margin:0}
+.kv dt{color:var(--muted);font-weight:500}
+.kv dd{margin:0}
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line-2)}
+.tl{position:relative;padding:0 0 16px}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:-23px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--indigo);border:3px solid var(--card)}
+.tl.pink::before{background:var(--pink)}
+.tl.green::before{background:var(--green)}
+.tl.yellow::before{background:var(--yellow)}
+.tl .when{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:0}
+.tl .what{font-weight:600;margin:2px 0}
+.tl .how{font-size:13.5px;color:var(--text-2)}
+
+/* flow, week, person */
+.flow{display:grid;grid-template-columns:repeat(var(--cols,6),minmax(0,1fr));gap:10px}
+@media (max-width:1100px){.flow{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+.flow .st{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.55;min-width:0;display:flex;flex-direction:column}
+html[data-theme="dark"] .flow .st{background:var(--card-2)}
+.flow .st b{display:block;font-size:13px;color:var(--indigo);margin-bottom:4px;font-weight:700}
+.flow .st .who{display:block;font-size:12.5px;color:var(--muted);margin-top:auto;padding-top:6px}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.day{background:var(--panel);border-radius:var(--r-s);padding:14px 16px;border:1px solid var(--line)}
+html[data-theme="dark"] .day{background:var(--card-2)}
+.day .d{font-weight:700;font-size:14px;color:var(--indigo);margin-bottom:8px}
+.day ul{list-style:none;padding:0;margin:0}
+.day li{margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5}
+.day li:first-child{border-top:0;padding-top:0}
+.day li:last-child{padding-bottom:0}
+.day .who{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.person{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start}
+.person .av{width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;color:#fff;font-family:Poppins,"Pretendard Variable",sans-serif}
+.av.a{background:#7459D9}.av.b{background:#14C393}.av.c{background:#F5B800}
+.person h3{margin:0 0 2px;font-size:18px}
+.person .sub{font-size:13px;color:var(--muted);margin-bottom:12px}
+.person .grid{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+
+/* link lists */
+.src-list a{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--text);line-height:1.5}
+.src-list a:last-child{border-bottom:0}
+.src-list a:hover{color:var(--indigo)}
+.src-list a span{display:block;font-size:12.5px;color:var(--muted)}
+
+/* right panel */
+.panel{background:var(--panel);border-left:1px solid var(--line);padding:24px 20px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.pcard{background:var(--card);border-radius:var(--r);padding:18px;box-shadow:var(--sh4);margin-bottom:16px}
+html[data-theme="dark"] .pcard{border:1px solid var(--line)}
+.pcard h3{font-size:14px;margin:0 0 8px;color:var(--text)}
+.pitem{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.pitem:last-child{border-bottom:0;padding-bottom:0}
+.pitem .n{font-weight:700;font-size:15px;line-height:1.2}
+.pitem .l{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:2px}
+.pitem .ico{width:38px;height:38px;border-radius:13px}
+.pitem .ico svg{width:17px;height:17px}
+.src{display:block;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.5}
+.src:last-child{border-bottom:0;padding-bottom:0}
+.src .t{display:block;font-weight:600;color:var(--text)}
+.src .m{display:block;font-size:12.5px;color:var(--muted)}
+a.src:hover .t{color:var(--indigo)}
+
+/* page-specific */
+#v-issues .card{max-width:880px}
+#v-marketing .kv{grid-template-columns:104px 1fr}
+
+/* responsive & print */
+@media (max-width:1280px){.app{grid-template-columns:80px minmax(0,1fr)}.panel{display:none}}
+@media (max-width:1100px){.date{display:none}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.app{grid-template-columns:1fr}.rail{display:none}.g2,.g3,.g4,.g5,.g6{grid-template-columns:1fr}.week{grid-template-columns:1fr}.two{columns:1}.person{grid-template-columns:1fr}.content{padding:20px 16px 40px}.topbar{padding:0 16px}h1{font-size:23px}.kv{grid-template-columns:84px 1fr}}
+@media print{.rail,.panel,.topbar{display:none}.app{display:block}.view{display:block!important;page-break-before:always}.card{box-shadow:none;border:1px solid #ddd}}
+.logo{background:#fff;box-shadow:0 0 0 1px var(--line)}
+.logo img{width:30px;height:30px;display:block}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="rail">
+  <div class="logo"><img src="data:image/png;base64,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" alt="GOOD TO GREAT"></div>
+  <button class="on" data-v="overview" title="개요"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span class="tip">개요</span></button>
+  
+  
+  <button data-v="roles" title="분장·일정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg><span class="tip">분장·일정</span></button>
+  <button data-v="process" title="프로세스"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h6l2 3h8v9H4z"/><path d="M4 7V5h5"/></svg><span class="tip">프로세스</span></button>
+  
+  <button data-v="marketing" title="마케팅"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-5v12L3 13z"/><path d="M11 17v4M7 12v5"/></svg><span class="tip">마케팅</span></button>
+  <button data-v="ledger" title="노션·시트"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg><span class="tip">노션·시트</span></button>
+  <button data-v="manage" title="팀 관리"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><span class="tip">팀 관리</span></button>
+  
+  
+</aside>
+<div class="main">
+  <div class="topbar">
+    <div class="tabs">
+      <button class="tab on" data-v="overview">개요</button>
+      
+      
+      <button class="tab" data-v="roles">분장·일정</button>
+      <button class="tab" data-v="process">프로세스</button>
+      
+      <button class="tab" data-v="marketing">마케팅</button>
+      <button class="tab" data-v="ledger">노션·시트</button>
+      <button class="tab" data-v="manage">팀 관리</button>
+      
+      
+    </div>
+    <div class="top-right">
+      <span class="date">2026.11.09 기준</span>
+      <button class="theme" id="theme" aria-label="다크 모드"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+    </div>
+  </div>
+  <div class="content">
+<section class="view on" id="v-overview">
+  <div class="hero">
+    <div>
+      <h1>운영지원팀 인수인계</h1>
+      <p class="lead-note"><span class="lead-badge">팀장</span><span>빨간색 <b>팀장</b>으로 표시된 부분은 원래 팀장 컨펌이 필요했던 일들이에요. 지금은 대표께서 확인해 주시면 됩니다.</span></p>
+    </div>
+  </div>
+
+  <div class="card ceo-todo">
+    <h2><span class="lead-badge">팀장</span>대표가 챙기실 것</h2>
+    <ul class="todo-list">
+      <li><span class="when">수시</span>신규 업체 · 단가 · 원가 판단</li>
+      <li><span class="when">수시</span>웹사이트 · 블로그 포스팅, 언론보도, AEO 관련 키워드 · 송출 원고 컨펌</li>
+      <li><span class="when">주 2회</span>지사 마감서 검수</li>
+      <li><span class="when">월초</span>매니저별 담당 장부 대조 결과 오류 검수</li>
+      <li><span class="when">월초</span>미수금 수취 현황 파악</li>
+    </ul>
+  </div>
+
+  <div class="grid g4">
+    <div class="card stat"><div class="k">매니저</div><div class="v">3명</div><div class="d">매니저 A 8/26 · 매니저 B 9/14 · 매니저 C 10/26 입사</div></div>
+    <div class="card stat"><div class="k">리뷰 거래처</div><div class="v">12곳</div><div class="d">물량의 대부분은 지사·협력사</div></div>
+    <div class="card stat"><div class="k">장부</div><div class="v">46개</div><div class="d">매입 20 · 매출 26, 담당 정·부 지정</div></div>
+    <div class="card stat"><div class="k">지사 정산</div><div class="v">주 2회</div><div class="d">화: 금~월 접수 전체 · 금: 화~목 접수 전체</div></div>
+  </div>
+
+  <div class="card tint">
+    <h2>매니저들에게 인계해 둔 질의 · 컨펌 창구</h2>
+    <div class="tablewrap"><table>
+      <tr><th>항목</th><th>창구</th></tr>
+      <tr><td class="k">운영지원팀 전반 관리</td><td><b class="o-ceo">대표</b>. 팀장 휴직 기간에는 팀장 자리와 대표 자리를 오가며 매니저 케어</td></tr>
+      <tr><td class="k">단가 결정</td><td>모든 업체는 <b class="o-ceo">대표</b> / 지사는 <b class="o-ceo">부대표</b></td></tr>
+      <tr><td class="k">신규 업체 유입</td><td>온보딩 1의 신규 업체 유입 프로세스대로 진행(숨고 · 크몽 등) + 대표와 실시간 소통</td></tr>
+      <tr><td class="k">그 외 업무 애로사항</td><td>G2G 마케팅운영본부 운영지원팀 방 또는 팀 대화방에서 대표 · 부대표께 질의</td></tr>
+      <tr><td class="k">리뷰</td><td class="owner">협력마케팅 팀장</td></tr>
+      <tr><td class="k">시스템 진행 · 회송 · 트래픽 · 슬롯 · 기타상품 · 기획 · AEO 등</td><td>① 온보딩 확인 → ② 대표 또는 부대표 → ③ 해당 실행사 방</td></tr>
+      <tr><td class="k">언론보도 (매주)</td><td><span class="owner o-b">매니저 B</span> · <span class="owner o-c">매니저 C</span> · <span class="owner o-a">매니저 A</span> 공동(정·부 없음) 기사 제작 · 협력사 접수 · 초안 → <span class="owner o-lead">팀장</span> 컨펌 → <span class="owner o-lead">팀장</span> 완료 후 발행</td></tr>
+      <tr><td class="k">지사 정산 (주 2회)</td><td><span class="owner o-a">매니저 A</span> 점검 → <span class="owner o-lead">팀장</span> 또는 경지부 컨펌 → 컨펌에 맞춰 수정 → 정산서 송부</td></tr>
+      <tr><td class="k">웹사이트 · 블로그 · 숨고 · 크몽</td><td><span class="owner o-b">매니저 B</span> ↔ <span class="owner o-lead">팀장</span> 수시 컨펌 · 소통</td></tr>
+      <tr><td class="k">메타</td><td><span class="owner o-a">매니저 A</span> ↔ <b class="o-ceo">부대표</b> 지속 소통</td></tr>
+      <tr><td class="k">영업자 성과 주간보고서</td><td class="owner">협력마케팅 팀장</td></tr>
+      <tr><td class="k">근태 · 연장근로 · 듀얼넘버</td><td class="owner">협력마케팅 팀장</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h2>한 주 리듬</h2>
+    <div class="week">
+      <div class="day"><div class="d">월</div><ul><li>지사 화요 정산 마감서 초안 → 검수<span class="who">금~월 접수 전체, 매니저 A</span></li><li>메타·DB 주간 보고서 작성 → 협력마케팅 팀장 보고<span class="who">매니저 A</span></li></ul></div>
+      <div class="day"><div class="d">화</div><ul><li>지사 화요 정산 마감서 송부 → 입금 → 세발<span class="who">매니저 A</span></li><li>언론보도 주제 컨펌<span class="who">매니저 B·매니저 C·매니저 A</span></li></ul></div>
+      <div class="day"><div class="d">수</div><ul><li>언론보도 기사 제작<span class="who">매니저 B·매니저 C·매니저 A</span></li><li>금요 정산분 자료 정리<span class="who">매니저 A</span></li></ul></div>
+      <div class="day"><div class="d">목</div><ul><li>지사 금요 정산 마감서 초안 → 검수<span class="who">화~목 접수 전체, 매니저 A</span></li><li>블로그 다음 주 주제<span class="who">매니저 B·매니저 A</span></li><li>보도 초안 컨펌<span class="who">매니저 B·매니저 C·매니저 A → <span class="owner o-lead">팀장</span></span></li></ul></div>
+      <div class="day"><div class="d">금</div><ul><li>협력사 주간 견적 오전<span class="who">매니저 B·매니저 C</span></li><li>지사 금요 정산 마감서 송부 → 입금 → 세발<span class="who">매니저 A</span></li><li>블로그 주제 확정 · 보도 최종 컨펌<span class="who"><span class="owner o-lead">팀장</span></span></li></ul></div>
+    </div>
+    <div class="callout indigo" style="margin-top:16px">
+      <b>월초 (전원)</b>
+      <ul class="small">
+        <li>본인 담당 업체·상품 전부 장부 / 톡방 / UI 대조 → 2~3일 안에 장부 오류 0건으로 맞춤</li>
+        <li>월초부터 미수금 본격 수취</li>
+        <li>협력사 트래픽·슬롯 월 견적서 협력사에 송부</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>업무에서 주로 쓰는 곳</h2>
+  <div class="grid g4">
+    <a class="card" target="_blank">
+      <div class="label">구글시트 · 공용</div>
+      <h3>운영본부 마스터 시트</h3>
+      <p class="small muted">모든 시트·UI·장부의 입구. 노션과 함께 전 업무에서 공용으로 사용</p>
+      <span class="pill indigo"></span>
+    </a>
+    <a class="card" target="_blank">
+      <div class="label">노션 · 공용</div>
+      <h3>운영지원팀 마스터 노션</h3>
+      <p class="small muted">마스터 시트와 함께 모든 업무에서 공용으로 쓰는 노션</p>
+      <span class="pill indigo"></span>
+    </a>
+    <a class="card" target="_blank">
+      <div class="label">구글시트</div>
+      <h3>운영지원팀 업무분장표</h3>
+      <p class="small muted">매니저별 정·부 담당 원본. 거래처·장부·마케팅 업무를 누가 맡는지</p>
+      <span class="pill indigo"></span>
+    </a>
+    <a class="card" target="_blank">
+      <div class="label">업무표</div>
+      <h3>AEO·SEO 발행 업무표</h3>
+      <p class="small muted">AEO 일별·주별·월별 스케줄과 키워드 정리</p>
+      <span class="pill indigo"></span>
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>운영지원팀 링크</h2>
+    <div class="grid g2">
+      <div>
+        <h4 style="margin-top:0">구글시트</h4>
+        <div class="src-list">
+          <a target="_blank">운영지원팀 월별 입출금 시트</a>
+          <a target="_blank">운영지원팀 택배대행 관리 시트</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="margin-top:0">노션</h4>
+        <div class="src-list">
+          <a target="_blank">운영지원팀 견적서 · 계산서</a>
+          <a target="_blank">운영지원팀 접수 파일</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="view" id="v-roles">
+  <h1>분장 · 일정</h1>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>하루</h2>
+      <div class="tablewrap"><table>
+        <tr><th class="nowrap">시각</th><th>할 일</th><th>담당</th></tr>
+        <tr><td class="k">10:00</td><td>당일 업무 공지, 매니저 확인 회신</td><td><span class="owner o-lead">팀장</span></td></tr>
+        <tr><td class="k">~11:00 · 15~16시</td><td>홍보글 게시(아이보스·셀클럽·마멘토)</td><td class="owner o-c">매니저 C</td></tr>
+        <tr><td class="k">매시간</td><td>메타·홈페이지·카톡 DB 확인 → 영업자 시트 기입 → 개인톡 전달</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">매일</td><td>메타 광고 일일 보고</td><td><span class="owner o-a">매니저 A</span> → <span class="owner o-lead">팀장</span></td></tr>
+        <tr><td class="k">매일</td><td>블로그·웹 포스팅: 리뷰 홈페이지 3 · 메인 홈페이지 3 · 네이버 블로그 3건</td><td class="owner o-b">매니저 B</td></tr>
+        <tr><td class="k">수시</td><td>크몽·숨고 문의 응대, 숨고 견적 발송</td><td class="owner o-b">매니저 B</td></tr>
+        <tr><td class="k">수시</td><td>협력사 가이드 접수·견적서·리스트, 협력사 C/S</td><td class="owner o-c">매니저 C</td></tr>
+        <tr><td class="k">~16:00</td><td>트래픽·슬롯 접수 (13:50 전 당일 구동)</td><td class="owner o-c">매니저 C</td></tr>
+        <tr><td class="k">수시</td><td>접수 정제 → 다우 상신 → 협력x운영지원 방 링크 → 배정 확인</td><td>접수자</td></tr>
+        <tr><td class="k">리스트 수신 후</td><td>당일 구매분 송장 접수, 관리 시트 기록, 노션 파일 업로드</td><td>접수자</td></tr>
+        <tr><td class="k">18:00</td><td>현황·퇴근 보고</td><td>전원 → <span class="owner o-lead">팀장</span></td></tr>
+        <tr><td class="k">퇴근 전</td><td>견적서·계산서·접수 파일 노션 업로드, 익일 라이브 세팅</td><td>전원</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <h2>월초 · 월간</h2>
+      <div class="tablewrap"><table>
+        <tr><th class="nowrap">시점</th><th>할 일</th><th>담당</th></tr>
+        <tr><td class="k">1~3일</td><td>본인 담당 업체·상품 전부 장부 / 톡방 / UI 대조, 2~3일 안에 오류 0건 후 결과 노티</td><td>전원 → <span class="owner o-lead">팀장</span>·경지부</td></tr>
+        <tr><td class="k">월초~</td><td>미수금 본격 수취</td><td>전원</td></tr>
+        <tr><td class="k">월초</td><td>협력사 트래픽·슬롯 월 견적서 → 더블체크 → 협력사 송부(트래픽 정산방)</td><td class="owner o-b">매니저 B · <span class="owner o-c">매니저 C</span></td></tr>
+        <tr><td class="k">~5일</td><td>듀얼넘버·알뜰폰 청구 취합 → 지결</td><td class="owner">협력마케팅 팀장</td></tr>
+        <tr><td class="k">월초</td><td>연장근로 산정 → 결의서 → 개인 내역 노션</td><td class="owner">협력마케팅 팀장</td></tr>
+        <tr><td class="k">월말 직후</td><td>협력사 시스템 진행 제품비 페이백 지결</td><td class="owner o-b">매니저 B</td></tr>
+        <tr><td class="k">월 단위</td><td>협력사 제품비 변동분, 협력사, 협력사 선충전, 협력사 후불</td><td>장부 담당</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>주간</h2>
+      <div class="tablewrap"><table>
+        <tr><th class="nowrap">요일</th><th>할 일</th><th>담당</th></tr>
+        <tr><td class="k">월</td><td>지사 화요 정산 마감서 초안 → 검수 (금~월 접수 전체)</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">월</td><td>메타·홈페이지·카톡 DB 주간 보고서 작성 → 협력마케팅 팀장 보고</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">월</td><td>협력사 전주 견적 결제 확인, 주말 리스트 일괄 전달</td><td class="owner o-b">매니저 B</td></tr>
+        <tr><td class="k">화</td><td>지사 화요 정산 마감서 송부 → 입금 확인 → 세발</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">화</td><td>언론보도 다음 주 주제 컨펌</td><td><span class="owner o-b">매니저 B</span> · <span class="owner o-c">매니저 C</span> · <span class="owner o-a">매니저 A</span></td></tr>
+        <tr><td class="k">수</td><td>언론보도 기사 제작 → 협력사 접수</td><td><span class="owner o-b">매니저 B</span> · <span class="owner o-c">매니저 C</span> · <span class="owner o-a">매니저 A</span></td></tr>
+        <tr><td class="k">목</td><td>지사 금요 정산 마감서 초안 → 검수 (화~목 접수 전체)</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">목</td><td>블로그 다음 주 주제 선정</td><td class="owner o-b">매니저 B</td></tr>
+        <tr><td class="k">목</td><td>보도 초안 컨펌</td><td><span class="owner o-b">매니저 B</span> · <span class="owner o-c">매니저 C</span> · <span class="owner o-a">매니저 A</span></td></tr>
+        <tr><td class="k">금 오전</td><td>협력사 주간 합산 견적서·세금계산서</td><td class="owner o-b">매니저 B · <span class="owner o-c">매니저 C</span></td></tr>
+        <tr><td class="k">금 오전</td><td>지사 금요 정산 마감서 수정 → 송부 → 입금 확인 → 세발</td><td class="owner o-a">매니저 A</td></tr>
+        <tr><td class="k">금</td><td>블로그 주제 확정 · 보도 최종 컨펌 · 검색 노출 확인</td><td><span class="owner o-lead">팀장</span></td></tr>
+        <tr><td class="k">주 1회</td><td>협력사 여러 곳 정산 확인</td><td>장부 담당</td></tr>
+      </table></div>
+    </div>
+    <div class="card">
+      <h2>접수 마감 시각</h2>
+      <div class="tablewrap"><table>
+        <tr><th>구분</th><th>마감</th><th>비고</th></tr>
+        <tr><td>트래픽·슬롯</td><td>16:00</td><td>13:50 전 당일 구동, 로직5·협력사 여러 곳 쇼핑은 익일</td></tr>
+        <tr><td>회송</td><td>14:00</td><td>이후 익일 리스트</td></tr>
+        <tr><td>일반 진행 · 쿠팡 시스템 진행</td><td>17:50</td><td>당일 진행, 리스트 18:30 전 또는 익일</td></tr>
+        <tr><td>네이버 시스템 진행(협력사)</td><td>17:10</td><td>입금 19:00(금 18:00), 입금 익일 진행</td></tr>
+        <tr><td>협력사 송장</td><td>17:00</td><td>이후 송장 익일 전달. 당사출력은 예외 건만</td></tr>
+        <tr><td>협력사 송장 회신</td><td>11 · 14 · 16시</td><td>16시 후 당직자, 없으면 익일</td></tr>
+        <tr><td>경지부 이체</td><td>13 · 16 · 18시</td><td>지출 보고 12:30 · 15:30 · 17:30</td></tr>
+      </table></div>
+    </div>
+  </div>
+</section>
+<section class="view" id="v-process">
+  <h1>프로세스</h1>
+
+  <div class="card">
+    <h2>1. 지사 주 2회 정산</h2>
+    <div class="flow">
+      <div class="st"><b>1 접수·장부</b>가이드 파일 상신, 지사 장부 즉시 기입<span class="who">매니저 A · 매니저 B · 수시</span></div>
+      <div class="st"><b>2 초안</b>UI·플랫폼·장부·카톡·다우 대조 → 마감내역서. 화요 정산은 월, 금요 정산은 목 퇴근 전<span class="who">매니저 A · 매니저 B</span></div>
+      <div class="st"><b>3 검수</b>장부·카톡·다우·플랫폼·UI 대조 후 오류를 확인 요청<span class="who"><span class="o-lead">팀장</span> · 전날 검수 후 익일 오전 10:00까지 지사 담당자에게 재송부</span></div>
+      <div class="st"><b>4 수정</b>확인 요청 반영해 마감서와 장부 함께 수정<span class="who">매니저 A · 매니저 B · 화/금 오전</span></div>
+      <div class="st"><b>5 송부</b>[G2G지사] 정산 방, 담당자 태그<span class="who">매니저 A · 매니저 B</span></div>
+      <div class="st"><b>6 입금·세발</b>이체확인증 확인 후 확정 금액으로 세금계산서 상신<span class="who">매니저 A · 매니저 B · 경지부</span></div>
+    </div>
+    <div class="callout indigo" style="margin-top:16px">
+      <b>팀장이 하던 마감서 초안 검수 방식</b>
+      <ol class="small">
+        <li>매니저 A·매니저 B이 올린 마감서 초안을 <b>장부 / 카카오톡 내역 / 다우오피스 내역 / 실제 플랫폼 진행 내역 / UI</b> 전부와 대조</li>
+        <li>안 맞는 부분(오류)을 찾아 매니저 A·매니저 B에게 확인 요청</li>
+        <li>매니저 A·매니저 B이 확인 요청을 보고 <b>마감서와 장부를 함께</b> 수정</li>
+        <li>수정본 재확인 후 지사에 송부</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2. 리뷰 접수 → 정산</h2>
+    <div class="flow">
+      <div class="st"><b>1 접수</b>업체 톡방 가이드 파일. 개인톡 접수는 팀 채팅으로 유도<span class="who">접수자</span></div>
+      <div class="st"><b>2 정제</b>배송형태·입금대행·택배대행, 수량·배분, 금액·옵션, 목적(링크/키워드)<span class="who">접수자</span></div>
+      <div class="st"><b>3 상신</b>다우 작업요청서. 대행사-업체-영업담당자 제목 규정<span class="who">접수자</span></div>
+      <div class="st"><b>4 배정</b>협력x운영지원 방에 링크 → 협력팀장 실무진 배정<span class="who">협력팀</span></div>
+      <div class="st"><b>5 노티·입금</b>주정산 업체는 접수 완료 노티, 그 외 견적서 → 입금 확인<span class="who">접수자</span></div>
+      <div class="st"><b>6 리스트·송장</b>당일분 송장 접수 → 송장 포함 리스트 재전송 → 노션 업로드<span class="who">접수자</span></div>
+      <div class="st"><b>7 정산</b>세발·지결 상신, 노션 업로드, 장부 기입, 미수금<span class="who">접수자</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. 택배대행 송장</h2>
+    <div class="tablewrap"><table>
+      <tr><th>구분</th><th>업체</th><th>사용 조건</th><th>송장 요청</th></tr>
+      <tr><td class="k">택대1</td><td>협력사</td><td>일반 진행 택배대행 · 시스템 진행 주소지 분산</td><td><b>11/6 접수 중단</b></td></tr>
+      <tr><td class="k">택대2</td><td>협력사 (롯데)</td><td>시스템 진행 관할주소지 · 주소지 집중</td><td>16:00 전 마감, 이후는 당직에 따라 다름</td></tr>
+      <tr><td class="k">택대3</td><td>협력사 (CJ)</td><td>시스템 진행 관할주소지 · 주소지 집중</td><td>-</td></tr>
+      <tr><td class="k">택대4</td><td>협력사 (롯데)</td><td>시스템 진행 관할주소지 · 주소지 집중</td><td>17:00 전, 이후는 송장 익일 전달</td></tr>
+      <tr><td class="k">택대5</td><td>협력사 (롯데)</td><td>일반 진행 택배대행 · 시스템 진행 주소지 분산</td><td>17:00 전, 이후는 송장 익일 전달</td></tr>
+    </table></div>
+    <ul class="small" style="margin-top:12px">
+      <li>시스템 진행 집중 건은 협력팀 팀장 배분에 따라 택대2·3·4로 나뉨</li>
+      <li>협력사 17:00 이후 당사출력은 예외 건만(송장 누락·급한 건). 전 직원 합산 하루 100건 초과 금지, 그 외는 업체에 송장 익일 전달로 안내</li>
+      <li>관할주소지 건은 파일명에 "(관할주소지)" 기재. 송장 전달 시 택배사도 함께 전달</li>
+      <li>접수 전 원본 리스트에서 내부 주소지(집중·분산) 확인. 당일 출고·마감 임박 송장은 폐기 불가</li>
+      <li>리스트는 누적. 당일 구매자·주문번호만 접수, 재접수 금지. 관리 시트 한 줄 = 접수 한 번</li>
+    </ul>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>4. 회송 (협력사)</h2>
+      <ul class="small">
+        <li>조건: 로켓·그로스, 와우 전용 제외. 건별 택배 또는 화물 일괄</li>
+        <li>견적 = 회송 실행가 + 제품비. 회송형 전용 URL로 등록</li>
+        <li>경지부 사전 보고: 회사명 · 일정 · 건수 · 제품비. 협력사 지결은 경지부</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>5. 트래픽 · 슬롯</h2>
+      <ul class="small">
+        <li>접수자가 접수부터 정산까지 끝까지 팔로업</li>
+        <li>매입 장부 · 매출 장부 · 내부자 시트 · 외부자 시트 4곳 기입</li>
+        <li>실행사마다 상품·단가가 달라 접수 전 어느 실행사인지 먼저 확인</li>
+        <li>정산: 정산서 → 접수일·수량 대조 → 검산 → 지결(정산서 첨부). 단가 변경은 경지부 노티 + 시트 수정</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>6. 세금계산서 · 지출결의</h2>
+      <ul class="small">
+        <li>받는 돈 세발, 나가는 돈 지결. 외주 건은 둘 다, 지결 댓글에 세발 링크</li>
+        <li>제목: YYMMDD 거래처 세금계산서 발행 / YYMMDD 거래처 품목 지출 건. 지사·협력사은 대행사-업체-영업담당자 필수</li>
+        <li>결재선: 기안 → 운영지원팀 팀장 → 마케팅운영 파트장 → 경지부 → 대표. 팀장 결재 후 경지부 화면에 노출</li>
+        <li>상신 서류 임의 회수 금지. 대결 완료 건은 경지부 노티 후 재기안</li>
+        <li>지결 금액 = 장부 금액. 개인 지급은 신분증·통장사본, 세전 기재</li>
+        <li>발행 당일 노션 견적서·계산서 관리 업로드. 업체에는 견적서 페이지만 읽기 공유</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>7. 월초 장부 대조 · 미수금</h2>
+      <ul class="small">
+        <li>1~2일: 전 상품 매입·매출 장부를 접수 내역·시트·UI와 대조, 오류 0건 후 결과 노티</li>
+        <li>직후 협력사 영업자별(지점 4곳) 트래픽 월정산서 → 트래픽 정산방</li>
+        <li>미수금 주내 수취. 경지부 월별 입출금 시트(C열 입금일, 보라색 = 세발 미상신) 수시 확인</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<section class="view" id="v-marketing">
+  <h1>마케팅</h1>
+
+  <div class="grid g2">
+    <div class="card">
+      <h2>1. 블로그 · 웹사이트 · 언론보도</h2>
+      <dl class="kv">
+        <dt>담당</dt><dd>블로그·웹사이트·AEO 매니저 B(정)·매니저 A(부) / 언론보도 매니저 B·매니저 C·매니저 A 3명 공동(정·부 없이 함께 진행) / 보도 장부 매니저 C, 정산 매니저 B</dd>
+        <dt>목적</dt><dd>AI 인용 선점, 구글·네이버 상위 노출. 11/4~12/31</dd>
+        <dt>물량</dt><dd>리뷰 홈페이지 3건 · 메인 홈페이지 3건 · 네이버 블로그 3건(일), 언론보도 주 1건</dd>
+        <dt>원고</dt><dd>클로드로 HT·QA·FAQ 3타입 → 협력사 AEO 90점 이상 → 업로드. 금칙어 23개 치환</dd>
+        <dt>이미지</dt><dd>젠스파크·Flow, 포스팅당 5~6장</dd>
+        <dt>보도 사이클</dt><dd>전주 월 조율 → 화 주제 컨펌 → 수 원고·배너 → 목 초안 컨펌 → 금 최종 → 월 게재. 협력사 2~3일 전 접수</dd>
+        <dt><span class="owner o-lead">팀장</span> 컨펌</dt><dd>화 보도 주제 · 목 초안 · 금 블로그 주제 확정·보도 최종</dd>
+        <dt>기준 문서</dt><dd><a target="_blank">AEO·SEO 발행 업무표 ↗</a>(일·주·월 스케줄, 키워드)</dd>
+      </dl>
+    </div>
+    <div class="stack">
+    <div class="card">
+      <h2>2. 홈페이지 · 카카오톡 DB</h2>
+      <dl class="kv">
+        <dt>담당</dt><dd>매니저 A(정) · 매니저 C(부)</dd>
+        <dt>경로</dt><dd>g2greview.com 상담문의 · gtog2024.com 도입문의 · 카톡 비즈니스 · 메타 인스턴트 폼</dd>
+        <dt>실무</dt><dd>매시간 확인 → 영업자별 DB 시트 기입 → 개인톡 전달. 채팅은 답하지 않고 캡처만</dd>
+        <dt>분배</dt><dd>홈페이지·카톡 DB는 신규 영업 매니저(3명), 메타는 전 영업자 균등. AEO 문의는 대표에게 엑셀</dd>
+        <dt>보고</dt><dd>일일 메타 성과 · 매주 월 주간 보고서 작성 → 협력마케팅 팀장 보고(광고비·CPL·영업자별 메이드율·제언)</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h2>3. 메타 광고</h2>
+      <dl class="kv">
+        <dt>담당</dt><dd>매니저 A(정) · 매니저 C(부). 방향은 메타방에서 부대표와 조율</dd>
+      </dl>
+    </div>
+    </div>
+  </div>
+
+  <div class="card">
+      <h2>4. 크몽 · 숨고</h2>
+      <dl class="kv">
+        <dt>담당</dt><dd>매니저 B(정) · 매니저 C(부). 상품·가격 변경은 <span class="owner o-lead">팀장</span> 컨펌</dd>
+        <dt>크몽 상품</dt><dd>리뷰체험단 · 회송형 · 라이브커머스 · AEO·GEO · AI 상세페이지 · 쿠팡TOP 리뷰어(승인 대기). 10/19~20 등록</dd>
+        <dt>유입 응대</dt><dd>결제 확인 → 단톡방 개설(방장 이양) → 접수 → 입금대행 원칙. 첫 거래는 운영지원팀, 이후 관리 주체는 대표 결정</dd>
+      </dl>
+    </div>
+</section>
+<section class="view" id="v-ledger">
+  <h1>노션 · 시트</h1>
+  <div class="callout indigo">
+    업무는 <b><a target="_blank">운영본부 마스터 시트 ↗</a></b>와 <b><a target="_blank">운영지원팀 마스터 노션 ↗</a></b> 두 곳을 공용으로 사용.
+    &nbsp;·&nbsp; <b><a target="_blank">업무분장표 ↗</a></b>
+    &nbsp;·&nbsp; <b><a target="_blank">AEO 업무표 ↗</a></b>
+  </div>
+
+  <div class="card">
+    <h2>어디서 무엇을 보나</h2>
+    <div class="grid g3">
+      <div><h4>돈이 들어왔는지</h4><ul class="small"><li>경지부 월별 입출금 시트 C열</li><li>입금알림방 캡처, 지사은 정산방 이체확인증</li></ul></div>
+      <div><h4>단가</h4><ul class="small"><li>온보딩 1 거래처별 단가표, 마스터 대행사단가 탭</li><li>지사은 단가DB 시트, 전체는 11/5 단가 엑셀</li></ul></div>
+      <div><h4>접수·진행 현황</h4><ul class="small"><li>gtog(일반) · gtogb(시스템 진행) 관리자</li><li>다우 결재 문서함, 택배대행 관리 시트 요약 탭</li></ul></div>
+      <div><h4>견적·계산서 발행 여부</h4><ul class="small"><li>노션 견적서·계산서 관리 업체 페이지(월 필터)</li></ul></div>
+      <div><h4>누가 무엇을 맡았는지</h4><ul class="small"><li><a target="_blank">운영지원팀 업무분장표</a></li></ul></div>
+      <div><h4>매니저가 무엇을 배웠는지</h4><ul class="small"><li>노션 직원 Workspace 아카이브·인수인계 DB</li></ul></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>노션</h2>
+    <div class="tablewrap"><table>
+      <tr><th class="nowrap">공간</th><th>내용</th><th>쓰임</th></tr>
+      <tr><td class="k">운영지원팀 DB</td><td>DB(자료) 93행: 시트·가이드 PDF·양식·계정 / DB(정보) 11장: 온보딩 1~4, 택배대행, 운영지원팀 이해, 월초 프로세스, 신입 첫날</td><td>대표은 운영지원팀 이해 · 월초 프로세스 두 장만 먼저</td></tr>
+      <tr><td class="k">온보딩 1</td><td>리뷰 프로세스·단가·배송 유형, 거래처별 단가표, 계좌·양식, 슬롯 오픈 방법</td><td>단가 질문의 원본</td></tr>
+      <tr><td class="k">온보딩 2</td><td>2-2 플랫폼별 매뉴얼·접수 프로세스(약 20만 자) / 2-3 정산·상신 규정·경지부 온보딩 / 2-4 계정·크몽·숨고</td><td>매니저 질문의 답. "노션 확인 후 질의" 원칙. 대표은 2-3 정산 공통·거래처별 요약·상신 규정만</td></tr>
+      <tr><td class="k">온보딩 3 · 4</td><td>접수 유의사항·불가 유형, 시스템 진행·회송, 특수 캠페인</td><td>업체 응대 문구 원본</td></tr>
+      <tr><td class="k">택배대행</td><td>택대 1~5 현황, 17시 기준, 업체별 참고</td><td>단가·택배사 변경 시 온보딩 1·경지부와 함께 갱신</td></tr>
+      <tr><td class="k">견적서 · 계산서 관리</td><td>업체별 견적서 페이지(리뷰 15 · 트래픽 10 · 바이럴 6) + 세금계산서 3종</td><td>발행 당일 업로드. 업체에는 견적서 페이지만 읽기 공유</td></tr>
+      <tr><td class="k">접수 파일 관리</td><td>택대 1~5 · 회송 · 협력사 여러 곳 · 한진 접수·송장 파일</td><td>톡방 파일 만료 대비, 택배대행 정산 근거</td></tr>
+      <tr><td class="k">직원 Workspace</td><td>아카이브(레퍼런스) · 인수인계 DB · 업무 요청 · 연장근로</td><td>배운 것은 당일 아카이브. 서로 접근 분리</td></tr>
+    </table></div>
+  </div>
+
+</section>
+<section class="view" id="v-manage">
+  <h1>팀 관리</h1>
+
+  <div class="card">
+    <h2>팀장이 하던 일 → 누가</h2>
+    <p class="small muted" style="margin:-6px 0 12px">빨간색 <b class="o-lead">팀장</b> = 팀장 공석 동안 대표가 맡는 역할</p>
+    <div class="tablewrap"><table>
+      <tr><th>일</th><th>빈도</th><th>담당</th></tr>
+      <tr><td class="k">지사 마감서 검수</td><td>주 2회</td><td><span class="owner o-lead">팀장</span> 또는 경지부 컨펌</td></tr>
+      <tr><td class="k">콘텐츠·보도·크몽·메타 컨펌</td><td>주 3~4회</td><td><span class="owner o-lead">팀장</span></td></tr>
+      <tr><td class="k">단가·예외 판단</td><td>수시</td><td class="owner o-ceo">대표 (지사는 부대표)</td></tr>
+      <tr><td class="k">경지부·협력팀 조율</td><td>매일</td><td>매니저 각자, 규칙 변경은 <span class="owner o-lead">팀장</span></td></tr>
+      <tr><td class="k">근태 · 연장근로 · 듀얼넘버 · 휴가</td><td>수시 · 월초</td><td class="owner">협력마케팅 팀장</td></tr>
+      <tr><td class="k">자료 관리 (분장표·온보딩·노션)</td><td>수시</td><td><span class="owner o-lead">팀장</span></td></tr>
+      <tr><td class="k">직원 관리 (면담·채용)</td><td>수시</td><td><span class="owner o-lead">팀장</span></td></tr>
+      <tr><td class="k">업체 전체 관리 · 사용자별 최종 정산</td><td>수시</td><td class="owner o-ceo">대표</td></tr>
+    </table></div>
+  </div>
+
+
+  <div class="card">
+    <h2>신입 인수인계 (2~5주)</h2>
+    <div class="flow">
+      <div class="st"><b>1 첫날</b>계약·지문·다우(총무), 업무용 카톡·구글·노션, 플랫폼 계정, 팀방 초대. 노션 링크 5개 → 다 읽고 노티<span class="who">팀장 · 총무</span></div>
+      <div class="st"><b>2 일정표·자료</b>인수인계 스케줄과 연습자료는 팀장이 만들고, 실제 인수인계는 해당 업무 담당자가 진행<span class="who">팀장 · 업무 담당자</span></div>
+      <div class="st"><b>3 동행</b>실접수를 선배 옆에서 처리. 없으면 연습자료<span class="who">선배</span></div>
+      <div class="st"><b>4 연습자료</b>업체별 접수 → 시트 → 견적 → 지결 → 계산서 → 노션. 선배 1차 → 팀장 2차 컨펌<span class="who">신입</span></div>
+      <div class="st"><b>5 기록</b>배운 것은 당일 아카이브. 하루 2~3회 진행 단계 확인<span class="who">신입</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>인수인계 진행 샘플</h2>
+    <p class="small" style="margin-top:-8px"><a target="_blank">노션 원본 보기 ↗</a></p>
+    <div class="grid g3" style="margin:12px 0 18px">
+      <div class="callout"><b>PART 1. 실무</b><br><span class="small">인수인계 현황에 따라 쉬운 업무부터 하나씩 단계적으로 실무 추가 (홍보글 업로드, 접수방, 리뷰 접수 등)</span></div>
+      <div class="callout"><b>PART 2. 인수인계</b><br><span class="small">팀장이 정한 스케줄에 맞춰 해당 업무 담당자가 신입에게 인수인계. 전일 미완료 건부터 이어서</span></div>
+      <div class="callout"><b>PART 3. 연습</b><br><span class="small">업체별 인계를 마친 뒤 연습자료 → 인계자 컨펌 → 코멘트 수정 → 압축 업로드(업체_연습자료N)</span></div>
+    </div>
+    <div class="tablewrap"><table>
+      <tr><th class="nowrap">날짜</th><th>인수인계 · 실무</th><th>연습자료</th></tr>
+      <tr><td class="k">10/26 (월)</td><td>온보딩 습득·개인 정리, 홍보글 아이보스·셀클럽·마멘토, 리뷰 접수 협력사·지사, 마스터 시트 구성·활용, 노션 활용법, 협력사 트래픽 톡방 협력사 여러 곳1·2, 협력사</td><td>협력사</td></tr>
+      <tr><td class="k">10/27 (화)</td><td>리뷰 플랫폼 계정 세팅, 리뷰 접수 협력사 여러 곳·지사, 협력사 트래픽 협력사 레드·제트·협력사</td><td>협력사1 · 지사1</td></tr>
+      <tr><td class="k">10/28 (수)</td><td>리뷰어·업무 계정 세팅. 이날부터 홍보글 매일 업로드는 매니저 C 담당</td><td>지사2 · 협력사2 · 협력사2</td></tr>
+      <tr><td class="k">10/29 (목)</td><td>UI 접수방 · 내부자 트래픽 접수방 트래픽·슬롯 전체(접수·실행·관리·오픈·장부·지결·월초대조·정산 / 협력사 여러 곳) </td><td>협력사</td></tr>
+      <tr><td class="k">10/30 (금)</td><td>실무: 협력사 주 정산서 오전 송부. 인계: 지사 리뷰·네이버 시스템 진행, 언론보도 협력사 전체, 협력사 여러 곳 장부·지결·정산</td><td>협력사 여러 곳2 · 협력사3</td></tr>
+      <tr><td class="k">11/02 (월)</td><td>인계: 협력사 장부·정산, 쇼핑라이브 협력사 정산 / 인계: 언론보도, 협력사, 협력사</td><td>실무 견적서 · 세금계산서</td></tr>
+      <tr><td class="k">11/03 (화)</td><td>월초 실무: 리뷰·트래픽·기타 장부 대조, 미수금 수취. 인계: 협력사 여러 곳 핫딜·인스타 마이크로, 웹·블로그·AEO·상위노출 / 인계: 홈페이지·카톡, 메타 광고·DB 분배·일일·주간 보고</td><td>-</td></tr>
+      <tr><td class="k">11/04 (수)</td><td>실무: 협력사 여러 곳·지사 리뷰 접수, 트래픽 접수방, 언론보도 원고·배너 초안. 인계: 크몽·숨고·상세페이지 / 인계: 지사 리뷰·네이버 시스템 진행</td><td>-</td></tr>
+      <tr><td class="k">11/05 (목)</td><td>실무 전반 + 협력사 접수, 언론보도 컨펌 → 수정 → 송출 요청</td><td>-</td></tr>
+      <tr><td class="k">11/06~</td><td>정해진 일정 없이 다른 매니저들과 실무를 단계적으로 진행하며 업무별 수시 인계</td><td>-</td></tr>
+    </table></div>
+  </div>
+</section>
+
+
+  </div><!-- /content -->
+</div><!-- /main -->
+<aside class="panel">
+  <div class="pcard">
+    <h3 style="margin-bottom:10px">매니저</h3>
+    <div class="pitem"><div class="ico indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div><div><div class="n">매니저 A</div><div class="l">지사·협력사 · Meta·DB·홈페이지 · 언론보도 · 영상·이미지 제작</div></div></div>
+    <div class="pitem"><div class="ico green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div><div><div class="n">매니저 B</div><div class="l">상위노출·AEO·블로그·웹 · 언론보도 · 크몽·숨고 · 협력사 여러 곳</div></div></div>
+    <div class="pitem"><div class="ico yellow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div><div><div class="n">매니저 C</div><div class="l">협력사 · 홍보계정 업로드 · 언론보도 · 트래픽 장부</div></div></div>
+  </div>
+  <div class="pcard">
+    <h3 style="margin-bottom:8px">운영지원팀 <span class="o-lead">팀장</span>이 확인해줘야 하는 업무</h3>
+    <span class="src"><span class="t">월</span><span class="m">지사 화요 정산 마감서 검수 (금~월 접수 전체)</span></span>
+    <span class="src"><span class="t">목</span><span class="m">지사 금요 정산 마감서 검수 (화~목 접수 전체) · 보도 초안 컨펌</span></span>
+    <span class="src"><span class="t">금</span><span class="m">블로그 주제 확정 · 보도 최종 컨펌 · 협력사 주 견적</span></span>
+    <span class="src"><span class="t">월초 1~3일</span><span class="m">장부 대조 결과(오류 0건) · 미수금 수취 · 협력사 트래픽·슬롯 월 견적서</span></span>
+    <span class="src"><span class="t">수시</span><span class="m">신규 업체 · 업체별 단가 · 원가 측정 등</span></span>
+  </div>
+  <div class="pcard">
+    <h3 style="margin-bottom:8px">바로 가기</h3>
+    <a class="src" target="_blank"><span class="t">운영본부 마스터 시트</span><span class="m">노션과 함께 전 업무 공용</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 업무분장표</span><span class="m">정·부 담당 원본</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 마스터 노션</span><span class="m">마스터 시트와 함께 전 업무 공용</span></a>
+    <a class="src" target="_blank"><span class="t">노션 운영지원팀 DB</span><span class="m">온보딩 · 자료</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 견적서 · 계산서</span><span class="m">업체별 발행 내역</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 접수 파일</span><span class="m">택대 1~5 · 회송</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 월별 입출금 시트</span><span class="m">입금일 · 세발 여부</span></a>
+    <a class="src" target="_blank"><span class="t">운영지원팀 택배대행 관리 시트</span><span class="m">접수 한 줄 = 한 번</span></a>
+    <a class="src" target="_blank"><span class="t">AEO·SEO 발행 업무표</span><span class="m">일·주·월 스케줄 · 키워드</span></a>
+  </div>
+</aside>
+</div><!-- /app -->
+<script>
+(function(){
+  const views=document.querySelectorAll('.view');
+  const btns=document.querySelectorAll('[data-v]');
+  function show(v){
+    if(!document.getElementById('v-'+v)) v='overview';
+    views.forEach(x=>x.classList.toggle('on', x.id==='v-'+v));
+    btns.forEach(b=>b.classList.toggle('on', b.dataset.v===v));
+    try{ localStorage.setItem('g2g-ceo-tab', v); }catch(e){}
+    window.scrollTo({top:0});
+  }
+  btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+  let init='overview'; try{ init=localStorage.getItem('g2g-ceo-tab')||init; }catch(e){}
+  if(location.hash){ const h=location.hash.slice(1); if(document.getElementById('v-'+h)) init=h; }
+  document.querySelectorAll('.flow').forEach(f=>f.style.setProperty('--cols', f.children.length));
+  show(init);
+  const t=document.getElementById('theme');
+  function applyTheme(m){ if(m==='dark') document.documentElement.setAttribute('data-theme','dark'); else document.documentElement.removeAttribute('data-theme'); }
+  let th='light'; try{ th=localStorage.getItem('g2g-theme')||th; }catch(e){}
+  applyTheme(th);
+  t.addEventListener('click',()=>{ th = th==='dark'?'light':'dark'; applyTheme(th); try{ localStorage.setItem('g2g-theme', th); }catch(e){} });
+})();
+</script>
+</body>
+</html>
